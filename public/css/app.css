@@ -1,0 +1,23 @@
+/* Simple clear theme */
+*{box-sizing:border-box}
+body{font-family:Inter, Arial, sans-serif;background:#f5f7fb;margin:0;color:#222}
+.app{display:flex;min-height:100vh}
+.sidebar{width:240px;background:#fff;padding:20px;border-right:1px solid #eee}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{height:40px}
+.sidebar nav a{display:block;padding:8px 6px;color:#333;text-decoration:none;margin:4px 0;border-radius:6px}
+.sidebar nav a:hover{background:#f0f8ff}
+.linkbtn{background:none;border:none;color:#007bff;cursor:pointer;padding:0;text-decoration:underline}
+.main{flex:1}
+header{display:flex;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #eee;background:transparent}
+.content{padding:20px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:8px;border:1px solid #eee}
+.btn{display:inline-block;padding:8px 12px;background:#007bff;color:#fff;border-radius:6px;text-decoration:none}
+.card{background:#fff;padding:16px;margin:8px 0;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,0.04)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.auth-page{display:flex;align-items:center;justify-content:center;height:100vh;background:linear-gradient(180deg,#f7fbff,#ffffff)}
+.auth-box{background:#fff;padding:24px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06);width:320px}
+.alert{padding:10px;border-radius:6px;margin-bottom:10px}
+.alert.success{background:#e6ffed;border:1px solid #b6f0c4}
+.alert.error{background:#ffeaea;border:1px solid #f3b6b6}
